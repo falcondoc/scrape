@@ -1,5 +1,5 @@
 {
-  "refreshed_utc": "2026-11-29T23:30:55.669590+00:00",
+  "refreshed_utc": "2026-11-30T05:08:59.019842+00:00",
   "count": 4,
   "mode": "live-filter",
   "items": [
@@ -11,7 +11,7 @@
       "entries_live": 599,
       "entries_parsed": 600,
       "bytes": 143158,
-      "refreshed_utc": "2026-11-29T23:29:59.571450+00:00",
+      "refreshed_utc": "2026-11-30T05:08:03.107224+00:00",
       "file": "playlist1.m3u",
       "kept_previous": false
     },
@@ -22,8 +22,8 @@
       "entries": 15,
       "entries_live": 15,
       "entries_parsed": 361,
-      "bytes": 3919,
-      "refreshed_utc": "2026-11-29T23:30:17.479482+00:00",
+      "bytes": 3905,
+      "refreshed_utc": "2026-11-30T05:08:17.742393+00:00",
       "file": "playlist2.m3u",
       "kept_previous": false
     },
@@ -35,7 +35,7 @@
       "entries_live": 52,
       "entries_parsed": 233,
       "bytes": 14707,
-      "refreshed_utc": "2026-11-29T23:30:38.733502+00:00",
+      "refreshed_utc": "2026-11-30T05:08:38.791673+00:00",
       "file": "playlist3.m3u",
       "kept_previous": false
     },
