@@ -1,5 +1,5 @@
 {
-  "refreshed_utc": "2026-12-04T09:24:42.249947+00:00",
+  "refreshed_utc": "2026-12-04T20:06:03.515610+00:00",
   "count": 4,
   "mode": "live-filter",
   "items": [
@@ -11,7 +11,7 @@
       "entries_live": 599,
       "entries_parsed": 600,
       "bytes": 143158,
-      "refreshed_utc": "2026-12-04T09:23:39.207421+00:00",
+      "refreshed_utc": "2026-12-04T20:05:17.346873+00:00",
       "file": "playlist1.m3u",
       "kept_previous": false
     },
@@ -20,12 +20,12 @@
       "label": "Adult Live + VOD (s)",
       "source_url": "https://raw.githubusercontent.com/falcondoc/above18/main/s.m3u",
       "entries": 15,
-      "entries_live": 15,
+      "entries_live": 0,
       "entries_parsed": 361,
       "bytes": 3911,
-      "refreshed_utc": "2026-12-04T09:23:56.881607+00:00",
+      "refreshed_utc": null,
       "file": "playlist2.m3u",
-      "kept_previous": false
+      "kept_previous": true
     },
     {
       "name": "playlist3",
@@ -35,7 +35,7 @@
       "entries_live": 52,
       "entries_parsed": 233,
       "bytes": 14707,
-      "refreshed_utc": "2026-12-04T09:24:23.696058+00:00",
+      "refreshed_utc": "2026-12-04T20:05:43.581883+00:00",
       "file": "playlist3.m3u",
       "kept_previous": false
     },
