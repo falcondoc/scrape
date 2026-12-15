@@ -1,7 +1,7 @@
 {
   "sources": 4,
-  "total_entries": 1208,
-  "refreshed_utc": "2026-12-14T23:55:18.673150+00:00",
+  "total_entries": 1207,
+  "refreshed_utc": "2026-12-15T17:38:58.076761+00:00",
   "playlists": [
     {
       "name": "playlist1",
@@ -11,7 +11,7 @@
       "entries_live": 599,
       "entries_parsed": 600,
       "bytes": 143158,
-      "refreshed_utc": "2026-12-14T23:54:43.373889+00:00",
+      "refreshed_utc": "2026-12-15T17:38:33.480904+00:00",
       "file": "playlist1.m3u",
       "kept_previous": false
     },
@@ -31,11 +31,11 @@
       "name": "playlist3",
       "label": "MPD / DRM Adult TV (u)",
       "source_url": "https://raw.githubusercontent.com/falcondoc/above18/main/u.m3u",
-      "entries": 52,
-      "entries_live": 52,
+      "entries": 51,
+      "entries_live": 51,
       "entries_parsed": 233,
-      "bytes": 14707,
-      "refreshed_utc": "2026-12-14T23:55:11.825089+00:00",
+      "bytes": 14591,
+      "refreshed_utc": "2026-12-15T17:38:56.139269+00:00",
       "file": "playlist3.m3u",
       "kept_previous": false
     },
