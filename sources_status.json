@@ -1,5 +1,5 @@
 {
-  "refreshed_utc": "2026-12-16T08:16:40.074169+00:00",
+  "refreshed_utc": "2026-12-16T20:36:17.214937+00:00",
   "count": 4,
   "mode": "live-filter",
   "items": [
@@ -11,7 +11,7 @@
       "entries_live": 599,
       "entries_parsed": 600,
       "bytes": 143158,
-      "refreshed_utc": "2026-12-16T08:16:11.172453+00:00",
+      "refreshed_utc": "2026-12-16T20:35:52.671634+00:00",
       "file": "playlist1.m3u",
       "kept_previous": false
     },
@@ -35,7 +35,7 @@
       "entries_live": 52,
       "entries_parsed": 233,
       "bytes": 14707,
-      "refreshed_utc": "2026-12-16T08:16:37.538036+00:00",
+      "refreshed_utc": "2026-12-16T20:36:15.261843+00:00",
       "file": "playlist3.m3u",
       "kept_previous": false
     },
