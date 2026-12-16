@@ -1,6 +1,6 @@
 #EXTM3U
 #COMBINED: 4 sources (live-filtered)
-#REFRESHED: 2026-12-15 17:38 UTC
+#REFRESHED: 2026-12-16 08:16 UTC
 #GENERATOR: mirror_sources.py (live-filter)
 
 # --- playlist1 | Desi / Kaamdesi VOD | 599 live ---
@@ -2448,7 +2448,7 @@ http://rrc1n3.top:80/live/a35758346/112233Aa/260434.ts
 #EXTINF:-1 tvg-id="260435" tvg-name="PORNBOX: MOMMY BLOWS BEST" tvg-logo="http://beststorage4you.com:80/logoscanais/ADULTOS-24-HORAS.png" group-title="Canais | Adultos +18",PORNBOX: MOMMY BLOWS BEST
 http://rrc1n3.top:80/live/a35758346/112233Aa/260435.ts
 
-# --- playlist3 | MPD / DRM Adult TV (u) | 51 live ---
+# --- playlist3 | MPD / DRM Adult TV (u) | 52 live ---
 
 #EXTINF:-1 tvg-id="MPD" tvg-logo="https://i.imgur.com/Z7trxue.png" group-title="MPD",MensNeco
 #KODIPROP:inputstreamaddon=inputstream.adaptive
@@ -2558,6 +2558,9 @@ https://dash3.antik.sk/stream/hisi_reality_tv/playlist_cbcs.mpd
 #EXTVLCOPT:http-referrer=https://miamitv.com/
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:139.0) Gecko/20100101 Firefox/139.0
 https://59ec5453559f0.streamlock.net/miamitvmodels/smil:529634/playlist.m3u8
+
+#EXTINF:-1 group-title="Adult TV",PassionXXX HD
+https://5f22d76e220e1.streamlock.net/canale9/canale9/playlist.m3u8
 
 #EXTINF:-1 group-title="Adult TV",Reality Kings TV
 http://88.212.7.11/live/test_realitykings_sd_hevc/playlist.m3u8
