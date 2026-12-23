@@ -1,9 +1,9 @@
 #EXTM3U
 #SOURCE: https://raw.githubusercontent.com/falcondoc/above18/main/u.m3u
 #LABEL: MPD / DRM Adult TV (u)
-#REFRESHED: 2026-12-23 04:01 UTC
+#REFRESHED: 2026-12-23 12:53 UTC
 #GENERATOR: mirror_sources.py (live-filter)
-#ENTRIES: 51
+#ENTRIES: 52
 #NOTE: only channels that returned HTTP 2xx on probe
 
 #EXTINF:-1 tvg-id="MPD" tvg-logo="https://i.imgur.com/Z7trxue.png" group-title="MPD",MensNeco
@@ -96,6 +96,12 @@ https://dash3.antik.sk/stream/hisi_eroxxx/playlist_cbcs.mpd
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
 #KODIPROP:inputstream.adaptive.license_key=https://drm.antik.sk/widevine/key
 https://dash3.antik.sk/stream/hisi_bang_u/playlist_cbcs.mpd
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-logo="https://www.poda.cz/wp-content/uploads/2023/02/passionxxx.png" video-track="1024x576" group-title="MPD",Passion XXX
+#EXTHTTP:{"User-Agent":"Mozilla/5.0 (X11; Linux armv7l) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/88.0.4324.182 Odin/88.4324.2.10 Safari/537.36 Model/Hisense-MT9602 VIDAA/6.0(Tesla;SmartTV;VS0732FC1;MTK9602/V0000.06.13K.O1124;HD;VS0732F;)","Referer":"https://webtv.sk/tv/"}
+#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
+#KODIPROP:inputstream.adaptive.license_key=https://drm.antik.sk/widevine/key
+https://dash3.antik.sk/stream/hisi_passion_xxx/playlist_cbcs.mpd
 
 #EXTINF:-1 tvg-logo="https://www.antik.sk/assets/img/channels/02b70e46c1fa0c211b4ab067aac32673.svg" group-title="MPD",Reality Kings TV
 #EXTHTTP:{"User-Agent":"Mozilla/5.0 (X11; Linux armv7l) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/88.0.4324.182 Odin/88.4324.2.10 Safari/537.36 Model/Hisense-MT9602 VIDAA/6.0(Tesla;SmartTV;VS0732FC1;MTK9602/V0000.06.13K.O1124;HD;VS0732F;)","Referer":"https://webtv.sk/tv/"}
